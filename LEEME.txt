@@ -1,0 +1,37 @@
+HOGARATE - ESPECIFICACION DE PRUEBAS EN GHERKIN
+
+Contenido
+- features/: 14 archivos .feature, relacionados con AT01-AT14 y sus US.
+- datos/AT11_referencias_cuota.csv: 20 entradas sinteticas y cuotas de referencia.
+- Los archivos usan el dialecto español (# language: es) y codificacion UTF-8.
+
+Estado
+Son especificaciones de pruebas. No se han ejecutado contra Hogarate y no
+incluyen implementaciones de pasos, automatizacion de interfaz ni reportes de
+aprobacion. Abrirlos en Word o VS Code no ejecuta las pruebas.
+
+Base
+Informe Cuarto Avance de ViabiHogar, apartado 3.3 y apartado 4.1, AT01-AT14.
+Se conserva el alcance y los umbrales de las historias originales.
+Los nombres, codigos de proyecto y demas registros de ejemplo son sinteticos.
+La implementacion de los pasos debe conservar los textos visibles establecidos
+en las historias del informe.
+
+Referencias y decisiones pendientes
+- AT03 y AT08 usan las reglas de calculo configuradas. El apartado 4.1 no define
+  sus formulas completas ni los pesos base. Se requiere un oraculo aprobado
+  antes de verificar numericamente esos puntajes. No se inventan formulas.
+- AT10 conserva 30 dias. Debe precisarse la hora y zona horaria del vencimiento.
+- AT11 emplea cuota de anualidad vencida, TEM efectiva desde TEA, saldo final
+  cero, sin seguros ni comisiones. Las 20 referencias equivalen a
+  -PAGO(TEM; meses; capital; 0; 0) y se calculan con alta precision. No son
+  evidencia de ejecucion del simulador ni de una hoja de calculo.
+- AT12-AT14 requieren fijar dispositivo, perfil de red, duracion y muestras
+  antes de la ejecucion. Esos parametros no se inventan como requisitos.
+- AT14 conserva 300 KB; debe acordarse la convencion de unidades al ejecutar.
+- Las pruebas no funcionales requieren herramientas de medicion y registros.
+
+Incorporacion al informe
+Agregar el Word de 4.3 despues de 4.2. Adjuntar este ZIP como anexo digital.
+En el informe se incluyen la matriz de cobertura y un archivo desarrollado
+como ejemplo. Los 14 archivos completos se encuentran en esta carpeta.
